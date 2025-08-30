@@ -1,0 +1,84 @@
+.account-wrapper {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+.account-left,
+.account-right {
+  flex: 1;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.account-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.account-form input,
+.account-form select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+}
+
+.account-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.account-form button:hover {
+  background-color: #0056b3;
+}
+
+.account-right h2 {
+  margin-bottom: 20px;
+}
+
+.account-right ul {
+  padding-left: 20px;
+  margin-bottom: 20px;
+  list-style: disc;
+}
+
+.account-right button {
+  background-color: #28a745;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.account-right button:hover {
+  background-color: #218838;
+}
+.form-message {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.form-message.success {
+  color: green;
+}
+
+.form-message.error {
+  color: red;
+}
